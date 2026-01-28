@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HLGR2FYLCF"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-HLGR2FYLCF');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junior Programmer | Portfolio</title>
+    <meta name="author" content="www.redes-expert.com.br - Alezysolution - Andrealezy Oliveira">
+    <meta name="description" content="Criamos seu site profissional em até 72 horas. Layouts modernos, responsivos e pagamento somente após a conclusão. Impulsione sua presenÃ§a online agora!">  
+    <meta property="og:description" content="Sites profissionais, rapidos e modernos. Saiba mais!">
+    <meta property="og:url" content="https://redes-expert.com.br">
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="./src/assets/icon.png" type="image/x-icon">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050614;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        .rotate {
+            transform: scaleX(-1);
+        }
+
+        .giro-suave {
+            animation: giroSuave 5s linear infinite 1.3s;
+        }
+
+        .fade-left {
+            transform: translate(-50%);
+            opacity: 0;
+            animation: 1s normalize forwards;
+        }
+
+        .fade-right {
+            transform: translate(50%);
+            opacity: 0;
+            animation: 1s normalize forwards;
+        }
+
+        .font-tech {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .hexagon-clip {
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        }
+
+        .glow-cyan {
+            filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.4));
+        }
+
+        .glow-purple {
+            filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.4));
+        }
+
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        }
+
+        @keyframes pulse-glow {
+
+            0%,
+            100% {
+                opacity: 0.5;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.8;
+                transform: scale(1.05);
+            }
+        }
+
+        @keyframes giroSuave {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes normalize {
+            to {
+                transform: translate(0);
+                opacity: 1;
+            }
+        }
+
+        .animate-pulse-slow {
+            animation: pulse-glow 4s ease-in-out infinite;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg,
+                    #22d3ee,
+                    #a855f7);
+            border-radius: 999px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg,
+                    #06b6d4,
+                    #9333ea);
+        }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react-hot-toast": "https://esm.sh/react-hot-toast@^2.4.1",
+    "@emailjs/browser": "https://esm.sh/@emailjs/browser@^4.4.1"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
